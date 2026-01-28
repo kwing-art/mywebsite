@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gaming Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* General Styles */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(180deg, #020617, #0f172a);
+            color: #e5e7eb;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 20px;
+            background: linear-gradient(135deg, #2563eb, #7c3aed);
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .hero-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #22c55e;
+            color: #022c22;
+            font-weight: bold;
+            border-radius: 30px;
+            text-decoration: none;
+        }
+
+        .hero-btn:hover {
+            background-color: #16a34a;
+        }
+
+        nav {
+            background-color: #020617;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #38bdf8;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #a5f3fc;
+        }
+
+        section {
+            padding: 30px 10%;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 24px;
+        }
+
+        /* Welcome / Cards */
+        .cards {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #1e293b;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        /* Games list */
+        .games-list {
+            background-color: #1e293b;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+            max-width: 100%;
+            margin: auto;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #020617;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            color: #94a3b8;
+        }
+
+        /* Responsive */
+        @media(min-width: 600px) {
+            .cards {
+                flex-direction: row;
+                justify-content: center;
+            }
+
+            .card {
+                width: 30%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h1>🎮 Gaming Hub</h1>
+    <p>Level up your skills. Discover top games.</p>
+    <a href="#guides" class="hero-btn">Start Gaming</a>
+</header>
+
+<!-- Navigation -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#guides">Guides</a>
+    <a href="#tips">Tips</a>
+    <a href="#games">Top Games</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- Home Section -->
+<section id="home">
+    <h2>Welcome Gamer</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Welcome All</h3>
+            <p>Welcome to Gaming Hub, a place where gamers of all levels can feel at home. Play smarter every day!</p>
+        </div>
+        <div class="card">
+            <h3>Learn & Improve</h3>
+            <p>Find simple guides, useful tips, and strategies to boost your skills and confidence in any game.</p>
+        </div>
+        <div class="card">
+            <h3>Play & Connect</h3>
+            <p>Discover top games, learn tactics, and level up alongside fellow gamers.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Guides Section -->
+<section id="guides">
+    <h2>Game Guides</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Improve Skills</h3>
+            <p>Practice consistently and learn from every match to level up your gameplay.</p>
+        </div>
+        <div class="card">
+            <h3>Best Settings</h3>
+            <p>Adjust your controls and sensitivity for smoother and more comfortable play.</p>
+        </div>
+        <div class="card">
+            <h3>Team Communication</h3>
+            <p>Clear communication with teammates leads to better coordination and more wins.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Tips Section -->
+<section id="tips">
+    <h2>Tips</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Stay Focused</h3>
+            <p>Keep your eyes on the game and avoid distractions to react faster.</p>
+        </div>
+        <div class="card">
+            <h3>Learn from Mistakes</h3>
+            <p>Every loss is a lesson—analyze what went wrong and improve next time.</p>
+        </div>
+        <div class="card">
+            <h3>Explore Strategies</h3>
+            <p>Try new tactics and experiment with different approaches to find what works best.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Top Games Section -->
+<section id="games">
+    <h2>Top Games</h2>
+    <div class="games-list">
+        <ol>
+            <li>Mobile Legends</li>
+            <li>Roblox</li>
+            <li>Minecraft</li>
+            <li>Valorant</li>
+            <li>Call of Duty</li>
+        </ol>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p style="text-align:center;">📧 gaminghub@example.com</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    © 2026 Gaming Hub. All rights reserved.
+</footer>
+
+</body>
+</html>
